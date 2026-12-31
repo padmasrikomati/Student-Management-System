@@ -9,7 +9,7 @@ FILE_NAME = "students.json"
 # =====================================
 def load_students():
     if os.path.exists(FILE_NAME):
-        with open(aFILE_NAME, "r") as file:
+        with open(FILE_NAME, "r") as file:
             return json.load(file)
     return []
 
